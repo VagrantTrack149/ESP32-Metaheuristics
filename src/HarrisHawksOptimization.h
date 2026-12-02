@@ -23,12 +23,9 @@ private:
     void clipearPosicion(std::vector<double>& pos) const;
     std::vector<double> calcularPromedioPoblacion() const;
 
-    std::vector<double> explorar(const Agente& halconActual,
-                                 const std::vector<double>& promedioPos);
+    std::vector<double> explorar(const Agente& halconActual,const std::vector<double>& promedioPos);
 
-    std::vector<double> explotar(const Agente& halconActual,
-                                 double energiaEscape,
-                                 double probEscape);
+    std::vector<double> explotar(const Agente& halconActual,double energiaEscape,double probEscape);
 
     std::vector<double> vueloLevy(int dimension) const;
 };
