@@ -10,9 +10,7 @@ namespace {
 constexpr double kPi = 3.14159265358979323846;
 } // namespace
 
-HarrisHawksOptimization::HarrisHawksOptimization(const Bounds& bounds,
-                                                 ObjectiveFunction fn,
-                                                 int tamPoblacion)
+HarrisHawksOptimization::HarrisHawksOptimization(const Bounds& bounds,ObjectiveFunction fn,int tamPoblacion)
     : Optimizer(bounds, fn, tamPoblacion) {}
 
 void HarrisHawksOptimization::iniciar() {

@@ -27,7 +27,7 @@ private:
 
     std::vector<double> explotar(const Agente& halconActual,double energiaEscape,double probEscape);
 
-    std::vector<double> vueloLevy(int dimension) const;
+    std::vector<double> vueloLevy(int dimension) const; 
 };
 
 }
